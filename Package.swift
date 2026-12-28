@@ -32,108 +32,108 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "AgoraRtcKit",
-            url: "https://download.shengwang.cn/swiftpm/ShengwangRtcEngine_macOS/4.7.1.120/AgoraRtcKit.xcframework.zip",
-            checksum: "786b5a04c609c5ffb06d02d3c911e19ec7a53d69cbb0b2723252dde88480cf06"
+            url: "https://download.shengwang.cn/swiftpm/ShengwangRtcEngine_macOS/4.7.1-rc1.120/AgoraRtcKit.xcframework.zip",
+            checksum: "eb9273973cb77b90248f84f05221bf23fa288679a51a7228232ecd18367f4077"
         ),
         .binaryTarget(
             name: "Agorafdkaac",
-            url: "https://download.shengwang.cn/swiftpm/ShengwangRtcEngine_macOS/4.7.1.120/Agorafdkaac.xcframework.zip",
-            checksum: "ca3416048119835a579058d994f776b2c7206bb6e0f7270bcf7a56517091da7b"
+            url: "https://download.shengwang.cn/swiftpm/ShengwangRtcEngine_macOS/4.7.1-rc1.120/Agorafdkaac.xcframework.zip",
+            checksum: "cd3104ea2b8dcf4daeb742a1f396da22abfd5fbca6483fd9a05e0360ca60d31d"
         ),
         .binaryTarget(
             name: "Agoraffmpeg",
-            url: "https://download.shengwang.cn/swiftpm/ShengwangRtcEngine_macOS/4.7.1.120/Agoraffmpeg.xcframework.zip",
-            checksum: "5d4a1a2afeb25af4d6f5dc9b8e1f4e984ce8b8d8578a2b40305c623b196a9528"
+            url: "https://download.shengwang.cn/swiftpm/ShengwangRtcEngine_macOS/4.7.1-rc1.120/Agoraffmpeg.xcframework.zip",
+            checksum: "65127b4999e248dda3c576d054f774037815683418b5621667f2449c01de923a"
         ),
         .binaryTarget(
             name: "AgoraSoundTouch",
-            url: "https://download.shengwang.cn/swiftpm/ShengwangRtcEngine_macOS/4.7.1.120/AgoraSoundTouch.xcframework.zip",
-            checksum: "8e7ff3fe357cf444680585dc4ce94a1c3905d821b12f7b4ac2bf6dc0a39f8dcb"
+            url: "https://download.shengwang.cn/swiftpm/ShengwangRtcEngine_macOS/4.7.1-rc1.120/AgoraSoundTouch.xcframework.zip",
+            checksum: "a82b3400712f57e5587138a9aac95697fbcadd87512f9957b81fbb08cab17dc3"
         ),
         .binaryTarget(
             name: "video_dec",
-            url: "https://download.shengwang.cn/swiftpm/ShengwangRtcEngine_macOS/4.7.1.120/video_dec.xcframework.zip",
-            checksum: "dac0884bf92f4b16603777ffbb1df364bf2f2128b345b9d8dc54015f657a0bb7"
+            url: "https://download.shengwang.cn/swiftpm/ShengwangRtcEngine_macOS/4.7.1-rc1.120/video_dec.xcframework.zip",
+            checksum: "80166f695b38eb644a9cabd22c7c6b0d43369dca7c4b5ed12ba45a03418e1521"
         ),
         .binaryTarget(
             name: "AgoraAiNoiseSuppressionExtension",
-            url: "https://download.shengwang.cn/swiftpm/ShengwangRtcEngine_macOS/4.7.1.120/AgoraAiNoiseSuppressionExtension.xcframework.zip",
-            checksum: "00646045499618bafd658a5b4c3cc67fb5dfb714339714bf13fb8f7c561695b3"
+            url: "https://download.shengwang.cn/swiftpm/ShengwangRtcEngine_macOS/4.7.1-rc1.120/AgoraAiNoiseSuppressionExtension.xcframework.zip",
+            checksum: "75b5b7fa0ae0f576ae8d89de90531ccdf87719ec724e7d89fc7cd22d94053eaf"
         ),
         .binaryTarget(
             name: "AgoraAiNoiseSuppressionLLExtension",
-            url: "https://download.shengwang.cn/swiftpm/ShengwangRtcEngine_macOS/4.7.1.120/AgoraAiNoiseSuppressionLLExtension.xcframework.zip",
-            checksum: "7d90016be43b5b499d094ad997c5472ca8f550ffeba0af5a8b4244aa5b576b3a"
+            url: "https://download.shengwang.cn/swiftpm/ShengwangRtcEngine_macOS/4.7.1-rc1.120/AgoraAiNoiseSuppressionLLExtension.xcframework.zip",
+            checksum: "ce653dd93938f90d2dd854fced6bb072320331154f0842ac56c68d843ab0d8d9"
         ),
         .binaryTarget(
             name: "AgoraAudioBeautyExtension",
-            url: "https://download.shengwang.cn/swiftpm/ShengwangRtcEngine_macOS/4.7.1.120/AgoraAudioBeautyExtension.xcframework.zip",
-            checksum: "286affad7eb02abc03dce770dda0d1c462e18afa58dea01fe82454e9bf3930f2"
+            url: "https://download.shengwang.cn/swiftpm/ShengwangRtcEngine_macOS/4.7.1-rc1.120/AgoraAudioBeautyExtension.xcframework.zip",
+            checksum: "e3b428149429db10e024f419bc31b97daad3f8628bbd93bdacb3ca3b52936b7e"
         ),
         .binaryTarget(
             name: "AgoraClearVisionExtension",
-            url: "https://download.shengwang.cn/swiftpm/ShengwangRtcEngine_macOS/4.7.1.120/AgoraClearVisionExtension.xcframework.zip",
-            checksum: "a3d95ee9cd0c57335a6bc6d64b091078385e25bb80d92c708924ccc800289434"
+            url: "https://download.shengwang.cn/swiftpm/ShengwangRtcEngine_macOS/4.7.1-rc1.120/AgoraClearVisionExtension.xcframework.zip",
+            checksum: "b09be871541dd0fb33d9c9417822686f014d0ee6240e5cf98b7323ee88e2c38f"
         ),
         .binaryTarget(
             name: "AgoraContentInspectExtension",
-            url: "https://download.shengwang.cn/swiftpm/ShengwangRtcEngine_macOS/4.7.1.120/AgoraContentInspectExtension.xcframework.zip",
-            checksum: "e7238c85c37858ef57eeca13962e3b8a8ed028a85d7369ea6b1ab0b58cdbabce"
+            url: "https://download.shengwang.cn/swiftpm/ShengwangRtcEngine_macOS/4.7.1-rc1.120/AgoraContentInspectExtension.xcframework.zip",
+            checksum: "856708af7199f85955f5893e076471d975ec8fc3f1997f0d945194eb6b3e141d"
         ),
         .binaryTarget(
             name: "AgoraSpatialAudioExtension",
-            url: "https://download.shengwang.cn/swiftpm/ShengwangRtcEngine_macOS/4.7.1.120/AgoraSpatialAudioExtension.xcframework.zip",
-            checksum: "6ac2c49a126de68edb3181ed79c079e1ae8aff2766ca438df586a81a5762ab34"
+            url: "https://download.shengwang.cn/swiftpm/ShengwangRtcEngine_macOS/4.7.1-rc1.120/AgoraSpatialAudioExtension.xcframework.zip",
+            checksum: "c69c3b93d0427850ffcc091011955651b4b4bb2efe2e3297f54c6b4ec2ef3e81"
         ),
         .binaryTarget(
             name: "AgoraVideoSegmentationExtension",
-            url: "https://download.shengwang.cn/swiftpm/ShengwangRtcEngine_macOS/4.7.1.120/AgoraVideoSegmentationExtension.xcframework.zip",
-            checksum: "69e429ceb4eb49033c11f4f1b5d60f1053eaf73bdf086402daa42a743736bb58"
+            url: "https://download.shengwang.cn/swiftpm/ShengwangRtcEngine_macOS/4.7.1-rc1.120/AgoraVideoSegmentationExtension.xcframework.zip",
+            checksum: "743c7c9b6536dfa80ff184449f1e0e855931eb39582b5d4c88b8ee4a921aeea9"
         ),
         .binaryTarget(
             name: "AgoraAiEchoCancellationExtension",
-            url: "https://download.shengwang.cn/swiftpm/ShengwangRtcEngine_macOS/4.7.1.120/AgoraAiEchoCancellationExtension.xcframework.zip",
-            checksum: "1e7cb01703bd1595849587ab76b9c880f25ddbbfa313ccf416c9c7c61e05cd4f"
+            url: "https://download.shengwang.cn/swiftpm/ShengwangRtcEngine_macOS/4.7.1-rc1.120/AgoraAiEchoCancellationExtension.xcframework.zip",
+            checksum: "b5ded4fc3b75b3b9e7449bf52a7f5039934325973fb3c76160e2d897554dc458"
         ),
         .binaryTarget(
             name: "AgoraAiEchoCancellationLLExtension",
-            url: "https://download.shengwang.cn/swiftpm/ShengwangRtcEngine_macOS/4.7.1.120/AgoraAiEchoCancellationLLExtension.xcframework.zip",
-            checksum: "7a3cf57a269d96e162012ca22b32f0cb653fff7091459bc58df77c93bc4af0f1"
+            url: "https://download.shengwang.cn/swiftpm/ShengwangRtcEngine_macOS/4.7.1-rc1.120/AgoraAiEchoCancellationLLExtension.xcframework.zip",
+            checksum: "5acfd2ae772d461e8900d48da3dccac906b6afeeb64498c432193633def4f0b4"
         ),
         .binaryTarget(
             name: "AgoraVideoQualityAnalyzerExtension",
-            url: "https://download.shengwang.cn/swiftpm/ShengwangRtcEngine_macOS/4.7.1.120/AgoraVideoQualityAnalyzerExtension.xcframework.zip",
-            checksum: "75097241e14f8a96d32ddeafd24304bfc92f17f041c844d7738dc0a82e27cdc7"
+            url: "https://download.shengwang.cn/swiftpm/ShengwangRtcEngine_macOS/4.7.1-rc1.120/AgoraVideoQualityAnalyzerExtension.xcframework.zip",
+            checksum: "f0bf031ee8bceb9cf89d736cb226337ba9b0408d37d051e77d279e6252052755"
         ),
         .binaryTarget(
             name: "AgoraFaceDetectionExtension",
-            url: "https://download.shengwang.cn/swiftpm/ShengwangRtcEngine_macOS/4.7.1.120/AgoraFaceDetectionExtension.xcframework.zip",
-            checksum: "b9b81729bd2cf85f5d87b22e03de55d974f56128b0f8444b789441ad0d2c53ef"
+            url: "https://download.shengwang.cn/swiftpm/ShengwangRtcEngine_macOS/4.7.1-rc1.120/AgoraFaceDetectionExtension.xcframework.zip",
+            checksum: "40d167f844e7bf702ee2b2bf4f47db08276e00f3a2a5ac5799a04bb6dc09e963"
         ),
         .binaryTarget(
             name: "AgoraFaceCaptureExtension",
-            url: "https://download.shengwang.cn/swiftpm/ShengwangRtcEngine_macOS/4.7.1.120/AgoraFaceCaptureExtension.xcframework.zip",
-            checksum: "3fac157e890dc4c2f696b9af04932e6053dc2df0fd63c0aa431a620c5b2efbb7"
+            url: "https://download.shengwang.cn/swiftpm/ShengwangRtcEngine_macOS/4.7.1-rc1.120/AgoraFaceCaptureExtension.xcframework.zip",
+            checksum: "5f935ccd01dc9839586fe35dbf0d3bcaed91f814d2ba583d11c97fb0d04d7f50"
         ),
         .binaryTarget(
             name: "AgoraLipSyncExtension",
-            url: "https://download.shengwang.cn/swiftpm/ShengwangRtcEngine_macOS/4.7.1.120/AgoraLipSyncExtension.xcframework.zip",
-            checksum: "1a7b2b4d73e454941edccbfea47111e2d3e024a0c1c33517ac0dcd42ddd52c0b"
+            url: "https://download.shengwang.cn/swiftpm/ShengwangRtcEngine_macOS/4.7.1-rc1.120/AgoraLipSyncExtension.xcframework.zip",
+            checksum: "debdc69f516f3b74704a904e5a33599bdb9f2bfbf87e1740ff0419c984788633"
         ),
         .binaryTarget(
             name: "AgoraVideoEncoderExtension",
-            url: "https://download.shengwang.cn/swiftpm/ShengwangRtcEngine_macOS/4.7.1.120/AgoraVideoEncoderExtension.xcframework.zip",
-            checksum: "407a3fdef356cb7bec63982c5acb9a11c4f7f26ed8e848e2061d450b3f4cbc46"
+            url: "https://download.shengwang.cn/swiftpm/ShengwangRtcEngine_macOS/4.7.1-rc1.120/AgoraVideoEncoderExtension.xcframework.zip",
+            checksum: "ae6192196323c12415794375981116d01456eff910ad1bcf3993d806f7975e88"
         ),
         .binaryTarget(
             name: "AgoraVideoAv1EncoderExtension",
-            url: "https://download.shengwang.cn/swiftpm/ShengwangRtcEngine_macOS/4.7.1.120/AgoraVideoAv1EncoderExtension.xcframework.zip",
-            checksum: "1b985460e26071967860b767bda758f3a6a8f3b6504f68abfea051e26d33cc29"
+            url: "https://download.shengwang.cn/swiftpm/ShengwangRtcEngine_macOS/4.7.1-rc1.120/AgoraVideoAv1EncoderExtension.xcframework.zip",
+            checksum: "ddbbb95cb39d76f1cf143855756109e586813b7b93b60ba449883864a6dcd1c2"
         ),
         .binaryTarget(
             name: "AgoraScreenCaptureExtension",
-            url: "https://download.shengwang.cn/swiftpm/ShengwangRtcEngine_macOS/4.7.1.120/AgoraScreenCaptureExtension.xcframework.zip",
-            checksum: "c4a0a4b38cfbf7633d304a184cf04228125fcfda3811d77398427ed2741cfef6"
+            url: "https://download.shengwang.cn/swiftpm/ShengwangRtcEngine_macOS/4.7.1-rc1.120/AgoraScreenCaptureExtension.xcframework.zip",
+            checksum: "97407fffb8a5d93acd86d5a3314fc720b036856074926421cdb6aed8d76d6e35"
         ),
         .target(
             name: "ShengwangInfra_macOS",
